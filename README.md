@@ -1,4 +1,4 @@
-# 🧠 NexDash — SaaS Analytics Dashboard
+# NexDash — SaaS Analytics Dashboard
 
 **A multi-tenant SaaS analytics dashboard with role-based access control, JWT authentication, and real-time data visualization**
 
