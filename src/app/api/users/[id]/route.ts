@@ -4,10 +4,11 @@ import { verifyAccessToken } from "@/lib/jwt";
 
 export async function PATCH(
   req: NextRequest,
-  { params }: { params: Promise<{ id: string }> }
+  context: { params: Promise<{ id: string }> }
 ) {
-  const { id } = await params;
   try {
+    const { id } = await context.params;
+
     const authHeader = req.headers.get("authorization");
     const cookieToken = req.cookies.get("accessToken")?.value;
     const token = cookieToken || authHeader?.replace("Bearer ", "");
