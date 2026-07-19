@@ -4,8 +4,9 @@ import { verifyAccessToken } from "@/lib/jwt";
 
 export async function PATCH(
   req: NextRequest,
-  { params }: { params: { id: string } }
+  { params }: { params: Promise<{ id: string }> }
 ) {
+  const { id } = await params;
   try {
     const authHeader = req.headers.get("authorization");
     const cookieToken = req.cookies.get("accessToken")?.value;
@@ -29,7 +30,7 @@ export async function PATCH(
     }
 
     const user = await prisma.user.update({
-      where: { id: params.id },
+      where: { id },
       data: { role },
       select: {
         id: true,
