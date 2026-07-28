@@ -119,7 +119,7 @@ export default function UsersPage() {
         )}
 
         {/* Table */}
-        <div className="bg-[#111111] border border-zinc-800 rounded-2xl overflow-hidden">
+        <div className="bg-[#111111] border border-zinc-800 rounded-2xl overflow-hidden overflow-x-auto">
           {loading ? (
             <div className="flex items-center justify-center py-16">
               <div className="w-6 h-6 border-2 border-violet-500 border-t-transparent rounded-full animate-spin" />

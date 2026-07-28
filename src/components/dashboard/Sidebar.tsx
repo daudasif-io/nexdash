@@ -58,13 +58,14 @@ export default function Sidebar() {
 
       {/* Sidebar */}
       <aside
-        className={`
-          fixed md:static inset-y-0 left-0 z-50
-          w-60 min-h-screen bg-[#111111] border-r border-zinc-800 
-          flex flex-col transition-transform duration-300
-          ${isOpen ? "translate-x-0" : "-translate-x-full md:translate-x-0"}
-        `}
-      >
+  suppressHydrationWarning
+  className={`
+    fixed md:static inset-y-0 left-0 z-50
+    w-60 min-h-screen bg-[#111111] border-r border-zinc-800 
+    flex flex-col transition-transform duration-300
+    ${isOpen ? "translate-x-0" : "-translate-x-full md:translate-x-0"}
+  `}
+>
         {/* Logo */}
         <div className="px-6 py-6 border-b border-zinc-800 flex items-center justify-between">
           <h1 className="text-xl font-bold text-white tracking-tight">
